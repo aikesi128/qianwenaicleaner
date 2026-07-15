@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.2e3.test.hello.deeplink</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>hellocleaner</string>
+			</array>
+		</dict>
+	</array>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>用于扫描截图、重复/相似/模糊照片与视频，并执行清理或压缩。</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>用于将压缩后的照片/视频副本写回相册。</string>
+	<key>NSContactsUsageDescription</key>
+	<string>用于识别重复与不完整联系人，并支持合并或删除。</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>用于扫描并清理已过期的日历事件。</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>用于扫描并清理已过期的日历事件。</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>用于快速解锁隐私保险箱。</string>
+	<key>GADApplicationIdentifier</key>
+	<string>ca-app-pub-3940256099942544~1458002511</string>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>用于向您展示更相关的广告内容。</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>zh-Hans</string>
+		<string>zh-Hant</string>
+		<string>ja</string>
+		<string>ko</string>
+		<string>es</string>
+		<string>fr</string>
+		<string>de</string>
+	</array>
+</dict>
+</plist>
